@@ -1,0 +1,5 @@
+type: "simpleqa-stats-calculation"
+input_dir: "data/task_outputs/simpleqa/answer_summarizations/"
+output_dir: "data/task_outputs/simpleqa/stats_calculation/"
+dependencies:
+  attach_to_clusters: "configs/simpleqa/simpleqa_answer_summarization.yaml"

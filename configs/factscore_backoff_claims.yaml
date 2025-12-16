@@ -1,0 +1,4 @@
+type: "factscore-claim"
+input_file_paths:
+  - "data/task_outputs/backoff_factscore_claims/processed.jsonl"
+output_dir: "data/task_outputs/backoff_factscore/"

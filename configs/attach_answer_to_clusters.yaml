@@ -1,0 +1,5 @@
+type: "attach-answers-to-clusters"
+input_dir: "data/task_outputs/factscore_answer_summarizations"
+output_dir: "data/task_outputs/answer_cluster_association"
+dependencies:
+  factscore_phrase_samples: "configs/answer_summarization.yaml"

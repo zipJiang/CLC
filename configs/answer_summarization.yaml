@@ -1,0 +1,6 @@
+type: "answer-summarization"
+input_dir: "data/task_outputs/factscore_phrase_samples"
+cache_path: ".cache/.gpt-4o.cache"
+output_dir: "data/task_outputs/factscore_answer_summarizations"
+dependencies:
+  phrase_sampling: "configs/sample_phrase_answer.yaml"

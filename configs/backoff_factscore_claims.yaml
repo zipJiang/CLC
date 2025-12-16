@@ -1,0 +1,7 @@
+type: "back-off-from-source-claim"
+model_path: "data/task_outputs/claim_rewriter_model/checkpoint-2034/"
+input_path: "data/CoreFActScore/FActScore/cast_topic_labeled/ChatGPT.jsonl"
+output_dir: "data/task_outputs/backoff_factscore_claims/"
+batch_size: 1
+dependencies:
+  model: "configs/train_claim_rewriter.yaml"

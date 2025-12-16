@@ -1,0 +1,6 @@
+type: "simpleqa-backoff"
+input_dir: "data/task_outputs/simpleqa/iterative_cluster/"
+output_dir: "data/task_outputs/simpleqa/answer_backoff/"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  iterative_cluster: "configs/simpleqa/simpleqa_iterative_clustering.yaml"

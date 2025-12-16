@@ -1,0 +1,18 @@
+type: "claim-rewriter-dataset-preparation"
+input_dir_map: 
+  "nq": "data/task_outputs/nq/top_answer_declarativized/"
+  "simple_qa": "data/task_outputs/simpleqa/top_answer_declarativized/"
+output_dir: "data/task_outputs/claim_rewriter_dataset/"
+model_name: "meta-llama/Meta-Llama-3-8B-Instruct"
+mapping_dict:
+  "nq":
+    - ["are somewhat confident", 50]
+    - ["are confident", 80]
+    - ["are certain", 98]
+  "simple_qa":
+    - ["would guess", 40]
+    - ["are somewhat confident", 98]
+seed: 42
+dependencies:
+  declarativized_nq: "configs/nq/nq_declarativize_top_answer.yaml"
+  declarativized_simpleqa: "configs/simpleqa/simpleqa_declarativize_top_answer.yaml"

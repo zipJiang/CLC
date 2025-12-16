@@ -1,0 +1,5 @@
+type: "merge-best-lora"
+input_dir: "data/task_outputs/claim_rewriter_model"
+output_dir: "data/task_outputs/merged_sft_model"
+dependencies:
+  sft: "configs/train_claim_rewriter.yaml"

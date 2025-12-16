@@ -1,0 +1,11 @@
+type: "direct-rewriting"
+input_dir: "data/task_outputs/nq/top_answer_declarativized/"
+output_dir: "data/task_outputs/nq/raw_backoff/"
+targ_percentages:
+  - 20
+  - 40
+  - 60
+  - 80
+  - 100
+dependencies:
+  standard_backoff: "configs/nq/nq_declarativize_top_answer.yaml"

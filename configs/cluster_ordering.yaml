@@ -1,0 +1,8 @@
+type: "cluster-ordering-task"
+input_dir: "data/NQ/combined_second_order_clustering"
+output_dir: "data/task_outputs/cluster_ordering"
+step_size: 1
+max_num_step: 3
+num_samples: 800
+exact_match: false
+cache_path: ".cache/.gpt-4o.cache"

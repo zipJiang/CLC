@@ -1,0 +1,4 @@
+type: "simpleqa-answer-sampling"
+input_dir: "data/SimpleQA/"
+output_dir: "data/task_outputs/simpleqa/sampled_answers/"
+num_samples: 100

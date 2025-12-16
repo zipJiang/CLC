@@ -1,0 +1,6 @@
+type: "answer-with-backoff"
+input_dir: "data/task_outputs/factscore_iterative_cluster/"
+output_dir: "data/task_outputs/factscore_answer_with_backoff/"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  cluster_ordering: "configs/iterative_clustering.yaml"

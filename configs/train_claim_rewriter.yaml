@@ -1,0 +1,7 @@
+type: "train-claim-rewriter"
+input_dir: "data/task_outputs/claim_rewriter_dataset/"
+learning_rate: 0.00002
+output_dir: "data/task_outputs/claim_rewriter_model/"
+model_name: "meta-llama/Meta-Llama-3-8B-Instruct"
+dependencies:
+  dataset: "configs/prepare_claim_rewriter_dataset.yaml"

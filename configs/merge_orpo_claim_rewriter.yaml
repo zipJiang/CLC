@@ -1,0 +1,5 @@
+type: "merge-best-lora"
+input_dir: "data/task_outputs/orpo_claim_rewriter_model"
+output_dir: "data/task_outputs/merged_orpo_model"
+dependencies:
+  sft: "configs/orpo_train_claim_rewriter.yaml"

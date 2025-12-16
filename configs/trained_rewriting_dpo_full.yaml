@@ -1,0 +1,9 @@
+type: "trained-rewriting"
+input_dir: "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/factscore_core_processing_without_rel_filtering/"
+model_dir: "data/task_outputs/merged_dpo_model/"
+output_dir: "data/task_outputs/trained_rewriting_dpo_full/"
+level_of_rewrites:
+  - ["would guess", 40]
+  - ["are somewhat confident", 50]
+  - ["are confident", 80]
+  - ["are certain", 98]

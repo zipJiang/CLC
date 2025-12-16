@@ -1,0 +1,6 @@
+type: "nq-answer-sampling"
+input_dir: "data/task_outputs/nq/sampled_questions/"
+output_dir: "data/task_outputs/nq/sampled_answers/"
+num_samples: 100
+dependencies:
+  question_sampling: "configs/nq/sample_questions.yaml"

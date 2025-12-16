@@ -1,0 +1,6 @@
+type: "answer-with-backoff"
+input_dir: "data/task_outputs/cluster_ordering"
+output_dir: "data/task_outputs/answer_with_backoff"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  cluster_ordering: "configs/cluster_ordering.yaml"

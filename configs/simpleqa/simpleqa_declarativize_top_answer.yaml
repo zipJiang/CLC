@@ -1,0 +1,6 @@
+type: "declarativize-top-answer"
+input_dir: "data/task_outputs/simpleqa/scoring/"
+output_dir: "data/task_outputs/simpleqa/top_answer_declarativized/"
+batch_size: 16
+dependencies:
+  prepared_answers: "configs/simpleqa/simpleqa_scoring.yaml"

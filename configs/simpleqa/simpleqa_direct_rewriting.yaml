@@ -1,0 +1,9 @@
+type: "direct-rewriting"
+input_dir: "data/task_outputs/simpleqa/top_answer_declarativized/"
+output_dir: "data/task_outputs/simpleqa/raw_backoff/"
+targ_percentages:
+  - 20
+  - 40
+  - 60
+  - 80
+  - 100

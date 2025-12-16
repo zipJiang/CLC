@@ -1,0 +1,17 @@
+type: "graded-factuality-scoring"
+input_dir: "data/task_outputs/factscore_answer_with_backoff/"
+output_dir: "data/task_outputs/factscore_graded_factuality_scoring/"
+cache_path: ".cache/.local-mistral.cache"
+support_scorer:
+  type: "llm-support"
+  model_name: "mistralai/Mistral-7B-Instruct-v0.3"
+  base_url: "http://localhost:22659/v1"
+  api_key: "token-abc123"
+  retriever:
+    type: "wikidoc"
+    db_path: "db/enwiki-20230401.db"
+    cache_path: "db/.cache/bios.cache"
+    embed_cache_path: "db/.cache/bios.embed.cache"
+    batch_size: 128
+dependencies:
+  answer_with_backoff: "configs/factscore_answer_with_backoff.yaml"

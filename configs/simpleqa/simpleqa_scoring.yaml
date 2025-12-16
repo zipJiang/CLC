@@ -1,0 +1,6 @@
+type: "simpleqa-scoring"
+input_dir: "data/task_outputs/simpleqa/answer_backoff/"
+output_dir: "data/task_outputs/simpleqa/scoring/"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  backoff: "configs/simpleqa/simpleqa_backoff.yaml"

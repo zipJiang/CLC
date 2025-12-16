@@ -1,0 +1,5 @@
+type: "examplar-filtering"
+input_dir: "data/task_outputs/simpleqa/scoring/"
+output_dir: "data/task_outputs/simpleqa/examplar_filtering/"
+dependencies:
+  scoring: "configs/simpleqa/simpleqa_scoring.yaml"

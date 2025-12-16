@@ -1,0 +1,38 @@
+# from .answer_with_backoff import AnswerWithBackoffTask
+# from .cluster_ordering_task import ClusterOrderingTask
+# from .question_generation_on_claim import QuestionGenerationOnClaim
+# from .sample_phrase_answer_with_template import SamplePhraseAnswerWithTemplateTask
+# from .answer_summarization import AnswerSummarizationTask
+# from .attach_answers_to_clusters import AttachAnswerToClusters
+# from .dataset_stats_calculation import DatasetStatsCalculation
+# from .iterative_clustering import IterativeClusteringTask
+# from .graded_factuality_scoring import GradedFactualityScoringTask
+from .examplar_filtering import ExamplarFilteringTask
+from .declarativize_answer import DeclarativizeTopAnswerTask
+from .claim_rewriter_dataset_preparation import ClaimRewriterDatasetPreparationTask
+from .dpo_claim_rewriter_dataset_preparation import DPOClaimRewriterDatasetPreparationTask
+from .orpo_train_claim_rewriter import ORPOTrainClaimRewriterTask
+from .train_claim_rewriter import TrainClassRewriterTask
+from .dpo_train_claim_rewriter import DPOTrainClaimRewriterTask
+from .back_off_from_source_claim import BackOffFromSourceClaimTask
+from .factscore_claim import FactScoreClaimTask
+from .direct_rewriting import DirectRewritingTask
+# simpleqa
+from .simpleqa_answer_sampling import SimpleQAAnswerSamplingTask
+from .simpleqa_answer_summarization import SimpleQAAnswerSummarizationTask
+from .simpleqa_attach_to_clusters import SimpleQAAttachToClusters
+from .simpleqa_stats_calculation import SimpleQAStatsCalculation
+from .simpleqa_iterative_clustering import SimpleQAIterativeClusteringTask
+from .simpleqa_backoff import SimpleQABackoffTask
+from .simpleqa_scoring import SimpleQAScoringTask
+from .simpleqa_ltt import SimpleQALTT
+# nq
+from .nq_sample_questions import NQQuestionSamplingTask
+from .nq_answer_sampling import NQAnswerSamplingTask
+from .nq_scoring import NQScoringTask
+from .nq_ltt import NQLTT
+# factscore
+from .sample_response import SampleResponseTask
+from .merge_best_lora import MergeBestLoraTask
+from .trained_rewriting import TrainedRewritingTask
+from .investigate_trained_rewriting import InvetigateTrainedRewritingTask

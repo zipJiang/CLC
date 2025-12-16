@@ -1,0 +1,6 @@
+type: "sample-phrase-answer-with-template"
+input_dir: "data/task_outputs/factscore_claim_quiz/"
+output_dir: "data/task_outputs/factscore_phrase_samples/"
+num_samples: 100
+# dependencies:
+#   question_gen: "configs/question_generation.yaml"

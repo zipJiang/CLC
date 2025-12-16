@@ -1,0 +1,10 @@
+type: "nq-ltt"
+input_dir: "data/task_outputs/nq/scoring/"
+cflm_dir: "data/cflm-data/nq/"
+raw_backoff_input_dir: "data/task_outputs/nq/raw_backoff_scoring/"
+output_dir: "data/task_outputs/nq/ltt/"
+cal_ratio: 0.5
+seed: 2265
+# dependencies:
+#   scoring: "configs/nq/nq_scoring.yaml"
+#   raw_backoff_scoring: "configs/nq/nq_score_direct_rewriting.yaml"

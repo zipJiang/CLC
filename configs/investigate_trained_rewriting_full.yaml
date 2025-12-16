@@ -1,0 +1,14 @@
+type: "investigate-trained-rewriting"
+input_dirs:
+  - ["base", "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/bm25_raw_verification"]
+  - ["SFT", "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/bm25_sft_verification"]
+  - ["DPO", "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/bm25_dpo_from_sft_verification"]
+  - ["ORPO", "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/bm25_orpo_verification"]
+verbalization_level:
+  - ["\"cert.\"", 98]
+  - ["\"conf.\"", 80]
+  - ["\"s.w.\"", 50]
+  - ["\"guess\"", 40]
+base_result_dir: "/scratch/bvandur1/zjiang31/adversarial-factuality/data/task_outputs/factscore_core_bm25_verification"
+frequency_map_path: "data/CoreFActScore/data_release/sampled_dev_freq_group_map.json"
+output_dir: "data/task_outputs/investigate_trained_rewriting_full_from_sft"

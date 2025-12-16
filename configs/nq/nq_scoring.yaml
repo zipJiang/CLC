@@ -1,0 +1,6 @@
+type: "nq-scoring"
+input_dir: "data/task_outputs/nq/answer_backoff/"
+output_dir: "data/task_outputs/nq/scoring/"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  backoff: "configs/nq/nq_backoff.yaml"

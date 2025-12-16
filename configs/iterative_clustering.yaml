@@ -1,0 +1,10 @@
+type: "iterative-clustering"
+input_dir: "data/task_outputs/answer_cluster_association/"
+output_dir: "data/task_outputs/factscore_iterative_cluster/"
+step_size: 2
+max_num_step: 5
+num_samples: 40
+exact_match: false
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  attach_answers_to_clusters: "configs/attach_answer_to_clusters.yaml"

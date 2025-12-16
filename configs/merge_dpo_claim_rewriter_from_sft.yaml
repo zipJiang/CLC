@@ -1,0 +1,5 @@
+type: "merge-best-lora"
+input_dir: "data/task_outputs/dpo_claim_rewriter_model_from_sft/"
+output_dir: "data/task_outputs/merged_dpo_model_from_sft/"
+dependencies:
+  sft: "configs/dpo_train_claim_rewriter_from_sft.yaml"

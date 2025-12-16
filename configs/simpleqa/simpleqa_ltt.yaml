@@ -1,0 +1,8 @@
+type: "simpleqa-ltt"
+input_dir: "data/task_outputs/simpleqa/scoring/"
+cflm_dir: "data/cflm-data/simpleqa/"
+output_dir: "data/task_outputs/simpleqa/ltt/"
+cal_ratio: 0.5
+seed: 2265
+# dependencies:
+#   scoring: "configs/simpleqa/simpleqa_scoring.yaml"  

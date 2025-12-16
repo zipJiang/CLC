@@ -1,0 +1,5 @@
+type: "simpleqa-attach-to-clusters"
+input_dir: "data/task_outputs/simpleqa/answer_summarizations/"
+output_dir: "data/task_outputs/simpleqa/attach_to_clusters/"
+dependencies:
+  answer_summary: "configs/simpleqa/simpleqa_answer_summarization.yaml"

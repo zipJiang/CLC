@@ -1,0 +1,6 @@
+type: "simpleqa-answer-summarization"
+input_dir: "data/task_outputs/simpleqa/sampled_answers/"
+output_dir: "data/task_outputs/simpleqa/answer_summarizations/"
+cache_path: ".cache/.gpt-4o.cache"
+dependencies:
+  phrase_sampling: "configs/simpleqa/sample_answers.yaml"

@@ -1,0 +1,4 @@
+type: "factscore-claim"
+input_file_paths:
+  - "data/CoreFActScore/FActScore/cast_topic_labeled/ChatGPT.jsonl"
+output_dir: "data/task_outputs/original_factscore/"

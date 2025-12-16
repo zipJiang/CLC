@@ -1,0 +1,5 @@
+type: "dataset-stats-calculation"
+input_dir: "data/task_outputs/answer_cluster_association"
+output_dir: "data/task_outputs/dataset_stats"
+dependencies:
+  answer_association: "configs/attach_answer_to_clusters.yaml"

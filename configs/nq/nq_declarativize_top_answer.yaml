@@ -1,0 +1,6 @@
+type: "declarativize-top-answer"
+input_dir: "data/task_outputs/nq/scoring/"
+output_dir: "data/task_outputs/nq/top_answer_declarativized/"
+batch_size: 16
+dependencies:
+  prepared_answers: "configs/nq/nq_scoring.yaml"

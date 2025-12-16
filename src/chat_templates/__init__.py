@@ -1,0 +1,5 @@
+from .base_template import BaseTemplate
+from .unli_template import UNLITemplate
+from .entity_rewrite_template import EntityRewriteTemplate
+from .bleached_answer_template import BleachedAnswerTemplate
+from .answer_shortening import AnswerShorteningTemplate
